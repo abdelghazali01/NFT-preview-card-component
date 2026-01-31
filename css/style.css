@@ -1,0 +1,146 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Blue-500: hsl(215, 51%, 70%);
+  --Cyan-400: hsl(178, 100%, 50%);
+  --Blue-950: hsl(225, 100%, 98%);
+  --Blue-900: hsl(217, 54%, 11%);
+  --Blue-950: hsl(216, 50%, 16%);
+  --Blue-800: hsl(215, 32%, 27%);
+  --White: hsl(0, 0%, 100%);
+}
+body {
+  font-size: 18px;
+  font-family: "Outfit", sans-serif;
+   background-color: var(--Blue-900);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container .card {
+  width: 350px;
+  height: 580px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  background-color: var(--Blue-950);
+  border-radius: 10px;
+}
+@media (max-width: 767px ) {
+  .container .card {
+    margin-top: 40%;
+    margin-bottom: 0;
+  }
+}
+.container .card .image {
+  padding: 20px 20px 10px ;
+  display: inline-block;
+  position: relative;
+}
+.container .card .image:hover:before {
+  content: url(../images/icon-view.svg);
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: calc(100% - 34px);
+  margin-top: 20px;
+  width: calc(100% - 40px);
+  margin-left: 20px;
+  border-radius: 10px;
+  background-color: hsla(178, 100%, 50%, 0.486);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.container .card .image img {
+  max-width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.container .card .text {
+  padding: 10px 20px;
+}
+.container .card .text h2 {
+  color: white;
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+.container .card .text h2:hover {
+ color: var(--Cyan-400);
+ cursor: pointer;
+}
+.container .card .text p {
+  color: var(--Blue-500);
+  line-height: 1.6;
+  font-weight: 200;
+}
+
+.container .card .price-time {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0px;
+  border-bottom: 1px solid var(--Blue-800);
+  width: calc(350px - 40px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container .card .price-time .price {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container .card .price-time .price img {
+  margin-right: 10px;
+}
+.container .card .price-time .price p {
+  color: var(--Cyan-400);
+  font-weight: 600;
+}
+.container .card .price-time .time {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container .card .price-time .time img {
+  margin-right: 10px;
+}
+
+.container .card .price-time .time p {
+  color: var(--Blue-500);
+}
+
+.container .card .creator {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+
+.container .card .creator img {
+  width: 30px;
+  margin-right: 10px;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+
+.container .card .creator p {
+  color: white;
+  font-size: 16px;
+  font-weight: 200;
+}
+.container .card .creator p span {
+  color: var(--Blue-500);
+}
